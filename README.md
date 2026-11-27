@@ -1,3 +1,5 @@
+🌐 **Portfolio:** [Explore My Portfolio](https://naveen022004.github.io/Naveen022004-portfolio/)
+
 # Hi there, I'm Naveen Sindhu! 👋
 
 ### 🚀 Computer Science Engineering Student | AI/ML Developer | Python Developer | Android Developer
