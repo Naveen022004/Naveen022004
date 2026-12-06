@@ -75,12 +75,14 @@ I enjoy working with Artificial Intelligence, Machine Learning, Deep Learning, P
 
 🔗 [View Project](https://github.com/Naveen022004/Productivity-Pro-App)
 
-### 4. Construction Delay Detection
+### 4. Drone Image Analysis
 
 - Computer Vision-based construction progress comparison.
 - Before-and-after drone image analysis.
 - Automated PDF report generation.
 - Python, OpenCV and Streamlit.
+
+🔗 [View Project](https://github.com/Naveen022004/Drone-Image-Analysis)
 
 ### 5. Water Pollution Monitoring Website
 
