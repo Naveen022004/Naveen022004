@@ -6,6 +6,15 @@ I build practical software projects across artificial intelligence, machine lear
 
 🌐 **Portfolio:** [naveen022004.github.io/Naveen022004-portfolio](https://naveen022004.github.io/Naveen022004-portfolio/)
 
+## Quick Navigation
+
+- [About Me](#about-me)
+- [Skills & Technologies](#skills--technologies)
+- [Featured Projects](#featured-projects)
+- [Certifications](#certifications)
+- [GitHub Statistics & Most Used Languages](#github-statistics--most-used-languages)
+- [Connect](#connect)
+
 ---
 
 ## About Me
